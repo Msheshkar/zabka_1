@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="section">
+    <h1>Employment Form</h1>
+
+    <form method="POST" class="w-50 mx-auto">
+
+        <input class="form-control mb-3" type="text" name="name" placeholder="Your Name">
+
+        <input class="form-control mb-3" type="email" name="email" placeholder="Email">
+
+        <input class="form-control mb-3" type="text" name="phone" placeholder="Phone">
+
+        <input class="form-control mb-3" type="text" name="position" placeholder="Position">
+
+        <input class="form-control mb-3" type="text" name="qualification" placeholder="Qualification">
+
+        <input class="form-control mb-3" type="text" name="experience" placeholder="Experience">
+
+        <button class="btn btn-primary">Apply Now</button>
+
+    </form>
+</div>
+
+{% endblock %}
